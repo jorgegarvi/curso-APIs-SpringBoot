@@ -6,7 +6,7 @@ import org.hibernate.annotations.CreationTimestamp;
 import org.hibernate.annotations.UpdateTimestamp;
 
 import java.math.BigDecimal;
-import java.time.LocalDate;
+import java.time.LocalDateTime;
 
 @Entity
 @Table(name="productos")
@@ -19,8 +19,9 @@ public class Producto {
     private String detalleProducto;
     private BigDecimal precioProducto;
 
+    @Column(updatable = false)
     @CreationTimestamp
-    private LocalDate fechaCreadoProducto;
+    private LocalDateTime fechaCreadoProducto;
     @UpdateTimestamp
-    private LocalDate fechaActualizadoProducto;
+    private LocalDateTime fechaActualizadoProducto;
 }
