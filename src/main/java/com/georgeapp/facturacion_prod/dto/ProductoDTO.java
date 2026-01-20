@@ -11,5 +11,4 @@ public class ProductoDTO {
     private String nombreProducto;
     private String detalleProducto;
     private BigDecimal precioProducto;
-
 }
